@@ -3,13 +3,13 @@ from typing import Annotated
 from fastapi import Body, APIRouter
 from fastapi.responses import JSONResponse, StreamingResponse
 
-from Services.CAService import CAService
+from app.Services.CAService import CAService
 
-from models.exemplosRequest import ExemplosRequest
-from models.requestParaExportarArquivo import RequestParaExportarArquivo
-from models.requestParaExportarJson import RequestParaExportarJson
-from models.infoCADto import InfoCADto
-from models.responsesModels import ResponsesModels
+from app.models.exemplosRequest import ExemplosRequest
+from app.models.requestParaExportarArquivo import RequestParaExportarArquivo
+from app.models.requestParaExportarJson import RequestParaExportarJson
+from app.models.infoCADto import InfoCADto
+from app.models.responsesModels import ResponsesModels
 
 router = APIRouter(tags=["Certificado de Aprovação"])
 caService  = CAService()
