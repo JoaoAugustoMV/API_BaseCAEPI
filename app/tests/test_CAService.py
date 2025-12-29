@@ -1,5 +1,5 @@
 from unittest import TestCase
-from Services.CAService import CAService
+from app.Services.CAService import CAService
 
 class test_CAService(TestCase):
     # def __init__(self):
