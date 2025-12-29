@@ -1,6 +1,6 @@
 from fastapi import Depends, FastAPI
 import uvicorn
-from routers import certificadoApovacao
+from .routers import certificadoApovacao
 
 from fastapi.middleware.cors import CORSMiddleware
 
