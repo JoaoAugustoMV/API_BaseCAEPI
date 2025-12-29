@@ -1,6 +1,6 @@
 from unittest import main, TestCase
 
-from Services.BaseDadosCaEPI import BaseDadosCaEPI
+from app.Services.BaseDadosCaEPI import BaseDadosCaEPI
 
 class test_BaseDadosCaEPI(TestCase):
     def test_se_baixou_e_retornou_dataframe(self):
