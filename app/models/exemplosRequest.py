@@ -1,5 +1,5 @@
-from models.requestParaExportarArquivo import RequestParaExportarArquivo
-from models.requestParaExportarJson import RequestParaExportarJson
+from .requestParaExportarArquivo import RequestParaExportarArquivo
+from .requestParaExportarJson import RequestParaExportarJson
 
 
 class ExemplosRequest():
